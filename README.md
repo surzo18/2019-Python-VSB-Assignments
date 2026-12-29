@@ -1,37 +1,31 @@
-# VŠB - Python course 🐍
+# Python labs and a Django project
 
-> <br>
-> Python course which I made during my study time at university in Ostrava. There are tasks, solutions, power point slides for subject and cheatsheets. There is also one project programmed in Django.
-> <br> <br>
+**Coursework archive · VŠB, Ostrava · 2019** · Twelve practical lessons, from Python functions and graphics to network programming, web development and machine learning.
 
-<br/>
+<img width="480" src="ReadmeImages/SpaceInvaders.png" alt="Original screenshot from the graphical programming exercise">
 
-<p align="center">
-  <img src="ReadmeImages/SpaceInvaders.png" />
-</p>
+## Where to start
 
-<br/>
+| Topic | Exercises |
+|---|---|
+| Fundamentals | [FizzBuzz](labs/01/) · [Functions I](labs/02/) · [Functions II](labs/03/) |
+| Events and graphics | [Vectors and observers](labs/04/) · [Game exercise](labs/05/) |
+| Data and networking | [Web scraping](labs/06/) · [Client and server sockets](labs/07/) |
+| Algorithms | [Shortest path](labs/08/) · [Tic-tac-toe](labs/09/) |
+| Web and data science | [Django](labs/10/) · [Machine learning](labs/11/) · [Notebooks](labs/12/) |
 
-## How to run
+## Semester project
+
+Start with the [Django project](Semestral%20Project/mysite/), then look at [the application](Semestral%20Project/mysite/todo/) and [management entry point](Semestral%20Project/mysite/manage.py).
+
+## Local environment
+
+Use a fresh virtual environment for each group of exercises. From the repository root:
+
+```sh
+python -m venv .venv
 ```
-You have to activate venv enviroment for proper operation.
-```
 
-<br/>
+Activate it using `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` in a POSIX shell. Install the packages required by the exercise you choose. Examples use different frameworks, including Pygame and Django. The [drawing exercise](labs/11/mnist-draw/requirements.txt) has a separate dependency list.
 
-## List of all labs themes
-|Order|Theme|
-|-----|-----| 
-|1    |Fizz Buzz |
-|2    |Basic functions |
-|3    |Basic functions 2 |
-|4    |Vectors + Observable pattern|
-|5    |Space Invaders|
-|6    |Web Scrapper - Tweets|
-|7    |Client - Server sockets communication |
-|8    |Shortnest path for graph|
-|9    |Tic-Tac Toe|
-|10    |Django framework|
-|11    |Machine learning|
-|12    |Jupyter notebook|
-
+The original lab environment dates from the course. Versions of Python and packages may need to be matched to the specific exercise. Use local sample data only.
